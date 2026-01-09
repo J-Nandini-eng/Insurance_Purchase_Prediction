@@ -1,0 +1,9 @@
+Age,EstimatedSalary,Prediction
+30,87000,Will NOT Purchase Insurance
+40,0,Will NOT Purchase Insurance
+40,100000,Will Purchase Insurance
+50,0,Will Purchase Insurance
+18,0,Will NOT Purchase Insurance
+22,600000,Will Purchase Insurance
+35,2500000,Will Purchase Insurance
+60,100000000,Will Purchase Insurance
